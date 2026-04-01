@@ -1,18 +1,24 @@
 [submodule "ThirdParty/imgui"]
 	path = ThirdParty/imgui
-	url = https://github.com/DiligentGraphics/imgui
+	url = https://github.com/MathMind0/imgui
+	branch = master
 [submodule "ThirdParty/args"]
 	path = ThirdParty/args
-	url = https://github.com/DiligentGraphics/args
+	url = https://github.com/MathMind0/args
+	branch = master
 [submodule "ThirdParty/zlib"]
 	path = ThirdParty/zlib
-	url = https://github.com/DiligentGraphics/zlib
+	url = https://github.com/MathMind0/zlib
+	branch = master
 [submodule "ThirdParty/libpng"]
 	path = ThirdParty/libpng
-	url = https://github.com/DiligentGraphics/libpng
+	url = https://github.com/MathMind0/libpng
+	branch = master
 [submodule "ThirdParty/stb"]
 	path = ThirdParty/stb
-	url = https://github.com/DiligentGraphics/stb.git
+	url = https://github.com/MathMind0/stb.git
+	branch = master
 [submodule "ThirdParty/json"]
 	path = ThirdParty/json
-	url = https://github.com/DiligentGraphics/json.git
+	url = https://github.com/MathMind0/json.git
+	branch = master
